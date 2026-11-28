@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+out/
+*.mp4
+*.progress
+*.log
+*.job.json
+.DS_Store
+Thumbs.db
